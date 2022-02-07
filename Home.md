@@ -1,47 +1,35 @@
-Welcome to the flutter_firebase_quizapp!
+## Welcome to the flutter-firebase-quiz app-ebook!
 
-Flutter, a UI Framework for building Apps on iOS, Android, the Web and Desktop.  
-
-At its core flutter combines a high-performance graphics engine (SKIA) with the Dart programming language in the development. Dart provides full type safety and stateful hot reload to help you build reliable apps quickly in production. Dart also compiles to native machine code which means your graphics will render beautifully on any platform.  
-
-Install flutter and then create a new project
-
-``` 
-flutter create [project_name]  
-```
-Now open the main dart file. This is where you build your app.
+![fireship](https://res.cloudinary.com/iicamp/image/upload/v1643589705/quizappFire_c1fkf5.png)
 
 
- 
-The UI is laid out like a tree of widgets and the framework provides hundreds of pre-built widgets to handle things like animations, scrolling responsive layout and more.
- 
-You can build your own widget by extending the stateless widget class
- 
- You then define your UI by overriding its build method
- 
- now it's important to understand that everything in Flutter is a widget
- 
-It’s method returns a widget and its children return widgets and their children return widgets giving us an expressive declarative UI structure which you can easily Traverse using flutters awesome tooling. 
- 
-whenever the input data to this widget changes flutter will rebuild the UI by calling your build method stateless widgets are immutable and don't have any internal data 
- 
-when you have an interactive widgets where the internal data might change based on user input 
- 
-you can extend a stateful widget properties defined on this class can be reactive for example we might have a counter that starts at zero 
- 
-then in our build method we have one of flutters built-in buttons that cause a function 
- 
-whenever it's pressed it increments the counter by coin set state which tells the framework that the widgets data has changed causing the UI to re-render with the latest data 
- 
-you can now play with this app on a real device using the flutter run command that's cool and all but let's make some changes 
- 
-we'll go back to our source code and Center the button on the middle of the screen instead of writing code 
- 
-just click on the button and hit control shift R 
- 
-then wrap your button with a center widget next change the color of the button and notice how flutter previews that color directly in your IDE 
- 
-now too hot reload the app simply type or into the command line it only took a few milliseconds to build a new version of our app and notice how the state of the counter was unchanged that's what I like to call an awesome developer experience this has been flutter in 100 seconds if you want to learn more check out my newly updated flutter fire based course on fire ship i/o . 
- 
-Thanks for watching.
+**Flutter Firebase** - The eBook will take you from zero to a complex production-ready iOS or Android app using real-world cloud infrastructure.
+
+
+⚡ What will I build?  
+
+Updated Nov 14th, 2021 Flutter v2.8.1
+
+This is a project-based eBook that will teach you how to build a flashcard app, inspired by apps like Duolingo and QuizUp. The app implements user authentication (Sign in with Google or Apple), tracks quiz progress in Firestore, uses dynamic animations, and shares data between screens.
+
+A flashcard was chosen because it provides a moderate amount of complexity with plenty of variety between learning concepts. My mission is to teach non-trivial concepts without getting bogged down in repetitive or boring tasks.  
+
+![Sreens](https://res.cloudinary.com/iicamp/image/upload/v1643403592/flutter_x05lka.png)  
+
+🕊️ What will I Learn?  
+👨‍🎤 Build a complete Flutter app with Firebase  
+🐣 Master the most common Flutter UI widgets  
+🔏 User Authentication (Apple, Google, Anonymous)  
+⚒️ State Management with Provider  
+🔥 Model relational Firestore data  
+🎭 Animation for real-time data streams  
+⚓ Organize large Flutter projects  
+🤖 Convert Firestore data to Dart Classes with JSON Serializable  
+🦺 Null safety  
+🚀 Deploy to the Apple App Store and Google Play  
+🤔 Is this Course Right for Me?  
+
+This course is intermediate level and designed to help you become a productive full-stack Flutter app developer. It assumes you have some basic knowledge of programming, ideally in a language similar to JavaScript, C#, or Java. It is fast-paced and similar to my style on YouTube, but far more in-depth and comprehensive.
+
+If you’re new to programming consider going through the Dart Language Course first. 
 
